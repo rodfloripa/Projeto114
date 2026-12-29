@@ -1,5 +1,4 @@
-# DSPy Support Agent Optimizer — Antes vs. Depois
-
+# DSPy na Otimização de Prompt
 <p align="justify">Este projeto demonstra, na prática, como otimizar um agente de suporte ao cliente utilizando o framework <strong>DSPy</strong>, por meio de uma comparação entre duas versões de implementação: <strong>V1, sem otimização automática</strong>, e <strong>V2, otimizada com BootstrapFewShot</strong>. O cenário utiliza uma loja fictícia chamada TechStore, cujo agente deve interpretar solicitações de clientes, aplicar políticas comerciais, produzir respostas adequadas e identificar situações que exigem encaminhamento para atendimento humano.</p>
 
 <p align="justify">O objetivo principal é demonstrar como a programação de LLMs baseada em assinaturas, métricas e otimizadores permite melhorar o comportamento de um modelo sem depender exclusivamente de ajustes manuais de prompts. O projeto utiliza um conjunto de 30 casos, sendo 20 destinados ao treinamento e 10 reservados para teste, permitindo comparar o comportamento inicial do agente com o comportamento obtido após a otimização.</p>
